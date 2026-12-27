@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: euclid-thirteen-books-euclid-1908
+scan: {provider: internet-archive, provider_id: "thirteenbookseu03heibgoog", sha256: 8490f2b8d1a0d0b5d35227cf202b5bd89d54cf049eff48356cfc6f838f5410cf}
