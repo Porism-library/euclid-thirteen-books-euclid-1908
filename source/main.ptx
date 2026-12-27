@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Euclid, The thirteen books of Euclid's Elements, Cambridge, Cambridge University Press, 1908. -->
+<!-- Catalog record: books/euclid-thirteen-books-euclid-1908.yml.  Scan: internet-archive thirteenbookseu03heibgoog. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-euclid-thirteen-books-euclid-1908">
+        <title>The thirteen books of Euclid's Elements</title>
+        <subtitle>Translated from the text of Heiberg with introduction and commentary. Volume III: Books X<ndash/>XIII and appendix</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+
+        </frontmatter>
+
+        <!-- Original: X. Book X -->
+        <part xml:id="book-x">
+            <title>Book X</title>
+            <!-- Original: Introductory note, printed pages 1-10 -->
+            <xi:include href="entries/ch1.ptx"/>
+            <!-- Original: Definitions, printed pages 10-13 -->
+            <xi:include href="entries/ch2.ptx"/>
+            <!-- Original: Propositions 1-47, printed pages 14-101 -->
+            <xi:include href="entries/ch3.ptx"/>
+            <!-- Original: Definitions II, printed pages 101-102 -->
+            <xi:include href="entries/ch4.ptx"/>
+            <!-- Original: Propositions 48-84, printed pages 102-177 -->
+            <xi:include href="entries/ch5.ptx"/>
+            <!-- Original: Definitions III, printed pages 177 -->
+            <xi:include href="entries/ch6.ptx"/>
+            <!-- Original: Propositions 85-115, printed pages 178-255 -->
+            <xi:include href="entries/ch7.ptx"/>
+            <!-- Original: Ancient extensions of the theory of Book X, printed pages 255-259 -->
+            <xi:include href="entries/ch8.ptx"/>
+        </part>
+        <!-- Original: XI. Book XI -->
+        <part xml:id="book-xi">
+            <title>Book XI</title>
+            <!-- Original: Definitions, printed pages 260-271 -->
+            <xi:include href="entries/ch9.ptx"/>
+            <!-- Original: Propositions, printed pages 272-364 -->
+            <xi:include href="entries/ch10.ptx"/>
+        </part>
+        <!-- Original: XII. Book XII -->
+        <part xml:id="book-xii">
+            <title>Book XII</title>
+            <!-- Original: Historical note, printed pages 365-368 -->
+            <xi:include href="entries/ch11.ptx"/>
+            <!-- Original: Propositions, printed pages 369-437 -->
+            <xi:include href="entries/ch12.ptx"/>
+        </part>
+        <!-- Original: XIII. Book XIII -->
+        <part xml:id="book-xiii">
+            <title>Book XIII</title>
+            <!-- Original: Historical note, printed pages 438-439 -->
+            <xi:include href="entries/ch13.ptx"/>
+            <!-- Original: Propositions, printed pages 440-511 -->
+            <xi:include href="entries/ch14.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: I. The contents of the so-called Book XIV. by Hypsicles, printed pages 512-519 -->
+            <xi:include href="entries/appendix-1.ptx"/>
+            <!-- Original: II. Note on the so-called "Book XV.", printed pages 519-520 -->
+            <xi:include href="entries/appendix-2.ptx"/>
+            <!-- Original: Addenda et corrigenda, printed pages 521-528 -->
+            <xi:include href="entries/addenda.ptx"/>
+            <!-- Original: General index of Greek words and forms, printed pages 529-534 -->
+            <xi:include href="entries/index-greek.ptx"/>
+            <!-- Original: General index, printed pages 535-554 -->
+            <xi:include href="entries/index-english.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
